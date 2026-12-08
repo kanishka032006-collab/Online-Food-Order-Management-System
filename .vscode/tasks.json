@@ -1,0 +1,11 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Food Order System in Terminal",
+			"type": "shell",
+			"command": "javac Food.java FoodOrderSystem.java; if ($LASTEXITCODE -eq 0) { java FoodOrderSystem }",
+			"isBackground": false
+		}
+	]
+}
